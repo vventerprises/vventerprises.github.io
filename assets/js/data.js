@@ -366,6 +366,10 @@ window.VV_DATA = {
    "Chat on WhatsApp",
    "వాట్సాప్‌లో చాట్ చేయండి"
   ],
+  "contact_whatsapp_note": [
+   "Messages only, for orders and questions",
+   "ఆర్డర్లు, సందేహాలకు మెసేజ్ మాత్రమే"
+  ],
   "contact_location": [
    "Khammam, Telangana",
    "ఖమ్మం, తెలంగాణ"
