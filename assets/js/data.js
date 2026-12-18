@@ -49,35 +49,35 @@ window.VV_DATA = {
    "en": "Korameenu Fish Pickle",
    "te": "కొర్రమీను చేప పచ్చడి",
    "price": 1800,
-   "image": "",
+   "image": "korameenu-fish.jpg",
    "available": true
   },
   "botcha-ravva-tella-fish": {
    "en": "Bocchu / Ravva / Tella Fish Pickle",
    "te": "బొచ్చు రవ్వ తెల్ల చేప పచ్చడి",
    "price": 1200,
-   "image": "",
+   "image": "botcha-ravva-tella-fish.jpg",
    "available": true
   },
   "naatu-kodi-with-bone": {
    "en": "Natu Kodi Pickle (With Bone)",
    "te": "నాటుకోడి పచ్చడి బోన్‌తో",
    "price": 1800,
-   "image": "",
+   "image": "naatu-kodi-with-bone.jpg",
    "available": true
   },
   "boneless-naatu-kodi": {
    "en": "Boneless Natu Kodi Pickle",
    "te": "నాటుకోడి పచ్చడి బోన్‌లెస్",
    "price": 2200,
-   "image": "",
+   "image": "boneless-naatu-kodi.jpg",
    "available": true
   },
   "mango": {
    "en": "Mango Pickle",
    "te": "మామిడికాయ పచ్చడి",
    "price": 500,
-   "image": "",
+   "image": "mango.jpg",
    "available": true
   },
   "amla": {
@@ -105,35 +105,35 @@ window.VV_DATA = {
    "en": "Lemon Pickle",
    "te": "నిమ్మకాయ పచ్చడి",
    "price": 500,
-   "image": "",
+   "image": "lemon.jpg",
    "available": true
   },
   "ginger": {
    "en": "Ginger Pickle",
    "te": "అల్లం పచ్చడి",
    "price": 500,
-   "image": "",
+   "image": "ginger.jpg",
    "available": true
   },
   "red-chilli": {
    "en": "Red Chilli Pickle",
    "te": "పండుమిర్చి పచ్చడి",
    "price": 500,
-   "image": "",
+   "image": "red-chilli.jpg",
    "available": true
   },
   "tamarind": {
    "en": "Tamarind Pickle",
    "te": "చింతకాయ పచ్చడి",
    "price": 500,
-   "image": "",
+   "image": "tamarind.jpg",
    "available": true
   },
   "bitter-gourd": {
    "en": "Bitter Gourd Pickle",
    "te": "కాకరకాయ పచ్చడి",
    "price": 500,
-   "image": "",
+   "image": "bitter-gourd.jpg",
    "available": true
   }
  },
