@@ -19,14 +19,14 @@ window.VV_DATA = {
  "products": {
   "chicken-with-bone": {
    "en": "Chicken Pickle (With Bone)",
-   "te": "చికెన్ పచ్చడి (ఎముకతో)",
+   "te": "చికెన్ పచ్చడి బోన్‌తో",
    "price": 1200,
    "image": "chicken-with-bone.jpg",
    "available": true
   },
   "boneless-chicken": {
    "en": "Boneless Chicken Pickle",
-   "te": "బోన్‌లెస్ చికెన్ పచ్చడి",
+   "te": "చికెన్ పచ్చడి బోన్‌లెస్",
    "price": 1400,
    "image": "boneless-chicken.jpg",
    "available": true
@@ -53,22 +53,22 @@ window.VV_DATA = {
    "available": true
   },
   "botcha-ravva-tella-fish": {
-   "en": "Botcha / Ravva / Tella Fish Pickle",
-   "te": "బొచ్చ / రవ్వ / తెల్ల చేప పచ్చడి",
+   "en": "Bocchu / Ravva / Tella Fish Pickle",
+   "te": "బొచ్చు రవ్వ తెల్ల చేప పచ్చడి",
    "price": 1200,
    "image": "",
    "available": true
   },
   "naatu-kodi-with-bone": {
-   "en": "Naatu Kodi Pickle (With Bone)",
-   "te": "నాటు కోడి పచ్చడి (ఎముకతో)",
+   "en": "Natu Kodi Pickle (With Bone)",
+   "te": "నాటుకోడి పచ్చడి బోన్‌తో",
    "price": 1800,
    "image": "",
    "available": true
   },
   "boneless-naatu-kodi": {
-   "en": "Boneless Naatu Kodi Pickle",
-   "te": "బోన్‌లెస్ నాటు కోడి పచ్చడి",
+   "en": "Boneless Natu Kodi Pickle",
+   "te": "నాటుకోడి పచ్చడి బోన్‌లెస్",
    "price": 2200,
    "image": "",
    "available": true
@@ -89,7 +89,7 @@ window.VV_DATA = {
   },
   "tomato": {
    "en": "Tomato Pickle",
-   "te": "టమాటా పచ్చడి",
+   "te": "టమాట పచ్చడి",
    "price": 500,
    "image": "tomato.jpg",
    "available": true
@@ -235,8 +235,8 @@ window.VV_DATA = {
    "నాన్-వెజ్ పచ్చళ్లు"
   ],
   "nonveg_sub": [
-   "Chicken, mutton, prawn, fish and naatu kodi pickles, priced per kg.",
-   "చికెన్, మటన్, రొయ్యలు, చేప, నాటు కోడి పచ్చళ్లు — కిలో ధరకు."
+   "Chicken, mutton, prawn, fish and natu kodi pickles, priced per kg.",
+   "చికెన్, మటన్, రొయ్యలు, చేప, నాటుకోడి పచ్చళ్లు — కిలో ధరకు."
   ],
   "per_kg": [
    "per kg",
