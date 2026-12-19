@@ -4,14 +4,15 @@ window.VV_DATA = {
  "businessName": "V V Enterprises",
  "packSizes": [
   {
-   "kg": 1,
-   "label": "1 kg"
+   "kg": 0.5,
+   "label": "500 g"
   },
   {
-   "kg": 2,
-   "label": "2 kg"
+   "kg": 1,
+   "label": "1 kg"
   }
  ],
+ "minOrderKg": 1,
  "products": {
   "chicken-with-bone": {
    "en": "Chicken Pickle (With Bone)",
@@ -215,8 +216,8 @@ window.VV_DATA = {
    "వాట్సాప్‌లో సులభంగా ఆర్డర్"
   ],
   "feat_lang": [
-   "Prices per kg, totals calculated for you",
-   "కిలో ధరలు, మొత్తం ఆటోమేటిక్‌గా లెక్కిస్తాం"
+   "500 g and 1 kg bottles. Minimum order 1 kg",
+   "500 గ్రా., 1 కిలో సీసాలు. కనీస ఆర్డర్ 1 కిలో"
   ],
   "veg_title": [
    "Veg Pickles",
@@ -307,8 +308,8 @@ window.VV_DATA = {
    "ఎలా ఆర్డర్ చేయాలి"
   ],
   "how_1": [
-   "Choose your pickles, pack size and quantity.",
-   "పచ్చళ్లు, ప్యాక్ సైజ్, సంఖ్య ఎంచుకోండి."
+   "Choose your pickles, pack size and quantity. The minimum order is 1 kg in total.",
+   "పచ్చళ్లు, ప్యాక్ సైజ్, సంఖ్య ఎంచుకోండి. కనీస ఆర్డర్ మొత్తం 1 కిలో."
   ],
   "how_2": [
    "Open the cart. The total is calculated for you.",
@@ -389,6 +390,14 @@ window.VV_DATA = {
   "cart_included": [
    "Included",
    "ధరలో కలిపి"
+  ],
+  "min_order": [
+   "Minimum order is 1 kg in total. You can mix pickles, for example two 500 g bottles.",
+   "కనీస ఆర్డర్ మొత్తం 1 కిలో. వేర్వేరు పచ్చళ్లు కలపవచ్చు, ఉదాహరణకు రెండు 500 గ్రా. సీసాలు."
+  ],
+  "min_add": [
+   "Please add 500 g more. Minimum order is 1 kg.",
+   "దయచేసి మరో 500 గ్రా. చేర్చండి. కనీస ఆర్డర్ 1 కిలో."
   ],
   "cart_spoon": [
    "Complimentary spoon with every bottle",

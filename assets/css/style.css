@@ -296,6 +296,8 @@ a.contact-card:hover { border-color: var(--green); }
 .f.invalid input, .f.invalid select, .f.invalid textarea { border-color: var(--chilli); }
 .f .err { color: var(--chilli); font-size: .8rem; font-weight: 500; }
 .f-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
+.min-note { font-size: .9rem; font-weight: 600; color: var(--chilli); background: var(--cream); padding: 10px 12px; border-radius: 10px; margin: 0 0 12px; }
+#toCheckout:disabled { opacity: .45; cursor: not-allowed; }
 .note { font-size: .82rem; color: var(--muted); background: var(--cream); padding: 10px 12px; border-radius: 10px; margin: 0; }
 
 /* mobile cart bar */
