@@ -395,6 +395,10 @@ window.VV_DATA = {
    "Minimum order is 1 kg in total. You can mix pickles, for example two 500 g bottles.",
    "కనీస ఆర్డర్ మొత్తం 1 కిలో. వేర్వేరు పచ్చళ్లు కలపవచ్చు, ఉదాహరణకు రెండు 500 గ్రా. సీసాలు."
   ],
+  "min_error": [
+   "Your order is less than 1 kg, so it cannot be placed. Please add 500 g more.",
+   "మీ ఆర్డర్ 1 కిలో కంటే తక్కువ ఉంది, కాబట్టి ఆర్డర్ చేయలేరు. దయచేసి మరో 500 గ్రా. చేర్చండి."
+  ],
   "min_add": [
    "Please add 500 g more. Minimum order is 1 kg.",
    "దయచేసి మరో 500 గ్రా. చేర్చండి. కనీస ఆర్డర్ 1 కిలో."

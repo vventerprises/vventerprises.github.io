@@ -297,7 +297,10 @@ a.contact-card:hover { border-color: var(--green); }
 .f .err { color: var(--chilli); font-size: .8rem; font-weight: 500; }
 .f-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
 .min-note { font-size: .9rem; font-weight: 600; color: var(--chilli); background: var(--cream); padding: 10px 12px; border-radius: 10px; margin: 0 0 12px; }
-#toCheckout:disabled { opacity: .45; cursor: not-allowed; }
+.min-error { font-size: .95rem; font-weight: 600; color: #fff; background: #B3261E; padding: 12px 14px; border-radius: 10px; margin: 0 0 12px; outline: none; }
+.min-error.shake { animation: minShake .4s; }
+@keyframes minShake { 20%, 60% { transform: translateX(-7px); } 40%, 80% { transform: translateX(7px); } }
+@media (prefers-reduced-motion: reduce) { .min-error.shake { animation: none; } }
 .note { font-size: .82rem; color: var(--muted); background: var(--cream); padding: 10px 12px; border-radius: 10px; margin: 0; }
 
 /* mobile cart bar */
