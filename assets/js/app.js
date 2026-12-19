@@ -69,7 +69,7 @@
   });
 
   /* ---------- cart ---------- */
-  var cart = store.get('vv_cart', []).filter(function (l) { return D.products[l.id] && D.products[l.id].available !== false; });
+  var cart = store.get('vv_cart', []).filter(function (l) { return D.products[l.id] && D.products[l.id].available !== false && D.packSizes.some(function (s) { return s.kg === l.kg; }); });
   function save() { store.set('vv_cart', cart); }
   function addToCart(id, kg, qty, quiet) {
     var line = cart.filter(function (l) { return l.id === id && l.kg === kg; })[0];

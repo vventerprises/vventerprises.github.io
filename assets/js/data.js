@@ -4,16 +4,12 @@ window.VV_DATA = {
  "businessName": "V V Enterprises",
  "packSizes": [
   {
-   "kg": 0.25,
-   "label": "250 g"
-  },
-  {
-   "kg": 0.5,
-   "label": "500 g"
-  },
-  {
    "kg": 1,
    "label": "1 kg"
+  },
+  {
+   "kg": 2,
+   "label": "2 kg"
   }
  ],
  "products": {
